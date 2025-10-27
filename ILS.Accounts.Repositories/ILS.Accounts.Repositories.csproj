@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ILS.ConnectionStrings.Client" Version="8.0.1" />
+    <PackageReference Include="ILS.Dapper" Version="8.0.1" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ILS.Accounts.DomainModel\ILS.Accounts.DomainModel.csproj" />
+  </ItemGroup>
+
+</Project>

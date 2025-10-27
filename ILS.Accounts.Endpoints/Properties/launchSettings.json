@@ -1,0 +1,42 @@
+{
+    "iisSettings": {
+        "windowsAuthentication": false,
+        "anonymousAuthentication": true,
+        "launchBrowser": true,
+        "launchUrl": "apidocs",
+        "iisExpress": {
+            "applicationUrl": "http://localhost:6230/",
+            "sslPort": 0
+        }
+    },
+    "profiles": {
+        "IIS Express": {
+            "commandName": "IISExpress",
+            "launchBrowser": true,
+            "launchUrl": "apidocs",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "applicationUrl": "http://localhost:6230"
+        },
+        "Localhost": {
+            "commandName": "Project",
+            "launchBrowser": true,
+            "launchUrl": "apidocs",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "applicationUrl": "http://localhost:6230"
+        },
+        "MachineName": {
+            "commandName": "Project",
+            "launchBrowser": true,
+            "launchUrl": "apidocs",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "LAUNCH_PROFILE": "MachineName"
+            },
+            "applicationUrl": "http://*:6230/"
+        }
+    }
+}

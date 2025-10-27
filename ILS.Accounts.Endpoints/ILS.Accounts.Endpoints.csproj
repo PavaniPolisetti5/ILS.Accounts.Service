@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ILS.Dapper" Version="8.0.1" />
+    <PackageReference Include="ILS.Exceptions.Middleware" Version="8.0.1" />
+    <PackageReference Include="ILS.Extensions" Version="8.0.0" />
+    <PackageReference Include="ILS.HealthChecks" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.14.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="8.1.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="8.1.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="8.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ILS.Accounts.DomainModel\ILS.Accounts.DomainModel.csproj" />
+    <ProjectReference Include="..\ILS.Accounts.Repositories\ILS.Accounts.Repositories.csproj" />
+    <ProjectReference Include="..\ILS.Accounts.Services\ILS.Accounts.Services.csproj" />
+  </ItemGroup>
+
+</Project>
